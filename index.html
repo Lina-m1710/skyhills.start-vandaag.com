@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Skyhills Start-vandaag – winkel voor premium ski-uitrusting en
+      winteravontuur
+    </title>
+    <meta
+      name="description"
+      content="Ontdek Skyhills ski-uitrusting zonder de deur uit te gaan. Bij Start-vandaag vind je zorgvuldig gekozen ski’s, kleding en accessoires – van je eerste set tot complete professionele gear. Snelle levering, deskundige selectie en klaar voor de berg."
+    />
+    <link rel="icon" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <header class="header">
+        <div class="header__inner">
+          <a href="/" class="header__logo">
+            <img src="images/logo.webp" alt="" />
+          </a>
+
+          <nav class="header__nav" id="mainNav" aria-label="Hoofdmenu">
+            <ul class="header__nav-list">
+              <li><a href="/" class="header__nav-link">Home</a></li>
+              <li>
+                <a href="about.html" class="header__nav-link">Over ons</a>
+              </li>
+              <li><a href="skis.html" class="header__nav-link">Ski’s</a></li>
+              <li>
+                <a href="clothing.html" class="header__nav-link">Kleding</a>
+              </li>
+              <li>
+                <a href="accessories.html" class="header__nav-link"
+                  >Accessoires</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" class="header__nav-link">Contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header__actions">
+            <a href="favorite.html" class="header__fav" aria-label="Favorieten">
+              <span class="header__fav-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 21s-6.5-4-9-8.3C1 9.1 2.5 5 6.4 4 8.7 3.3 10.7 4.8 12 6.5c1.3-1.7 3.3-3.2 5.6-2.5 3.9 1 5.4 5.1 3.4 8.7C18.5 17 12 21 12 21z"
+                  />
+                </svg>
+              </span>
+              <span class="header__fav-count">0</span>
+            </a>
+
+            <a href="cart.html" class="header__cart" aria-label="Winkelwagen">
+              <span class="header__cart-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M7 4h-2l-1 3h2l2.5 9h9l2.5-9h2l-1-3h-2" />
+                  <circle cx="10" cy="20" r="1.5" />
+                  <circle cx="17" cy="20" r="1.5" />
+                </svg>
+              </span>
+              <span class="header__cart-count">0</span>
+            </a>
+
+            <button
+              class="header__burger"
+              id="burgerBtn"
+              aria-label="Menu openen"
+              aria-expanded="false"
+            >
+              <span class="header__burger-line"></span>
+              <span class="header__burger-line"></span>
+              <span class="header__burger-line"></span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="hero-section">
+          <div class="hero-section__content">
+            <h1>Skyhills Start-vandaag – jouw winter begint hier</h1>
+            <p>
+              Premium ski-uitrusting en kleding om elke afdaling onvergetelijk
+              te maken.
+            </p>
+            <a href="#category" class="hero-btn">Shop nu</a>
+          </div>
+        </section>
+
+        <section class="category" aria-label="Categorieën" id="category">
+          <div class="category__inner">
+            <header class="category__header">
+              <span class="category__eyebrow">Shop per categorie</span>
+              <h2 class="category__title">
+                Kies waar je winter met Skyhills vandaag begint
+              </h2>
+              <p class="category__subtitle">
+                Vind snel wat je nodig hebt – van complete ski-sets tot warme
+                lagen en slimme accessoires voor op de piste.
+              </p>
+            </header>
+
+            <div class="category__grid">
+              <a href="skis.html" class="category-card category-card--skis">
+                <div class="category-card__bg"></div>
+                <div class="category-card__overlay"></div>
+                <div class="category-card__content">
+                  <span class="category-card__tag">01</span>
+                  <h3 class="category-card__title">Ski’s</h3>
+                  <p class="category-card__text">
+                    All-mountain, piste en freeride ski’s – afgestemd op jouw
+                    niveau en stijl.
+                  </p>
+                  <span class="category-card__link">Bekijk ski’s →</span>
+                </div>
+              </a>
+
+              <a
+                href="clothing.html"
+                class="category-card category-card--kleding"
+              >
+                <div class="category-card__bg"></div>
+                <div class="category-card__overlay"></div>
+                <div class="category-card__content">
+                  <span class="category-card__tag">02</span>
+                  <h3 class="category-card__title">Kleding</h3>
+                  <p class="category-card__text">
+                    Waterdichte jassen, broeken en thermolagen die je warm
+                    houden zonder bulk.
+                  </p>
+                  <span class="category-card__link">Shop kleding →</span>
+                </div>
+              </a>
+
+              <a
+                href="accessories.html"
+                class="category-card category-card--accessoires"
+              >
+                <div class="category-card__bg"></div>
+                <div class="category-card__overlay"></div>
+                <div class="category-card__content">
+                  <span class="category-card__tag">03</span>
+                  <h3 class="category-card__title">Accessoires</h3>
+                  <p class="category-card__text">
+                    Helmen, brillen, handschoenen en meer – kleine details,
+                    groot verschil op de berg.
+                  </p>
+                  <span class="category-card__link">Ontdek accessoires →</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="about" id="about">
+          <div class="about__inner">
+            <header class="about__header">
+              <span class="about__eyebrow">Over Start-vandaag</span>
+              <h2 class="about__title">
+                Voor wie leeft voor sneeuw, berglucht en Skyhills
+              </h2>
+              <p class="about__subtitle">
+                Wij selecteren ski-uitrusting die echt verschil maakt — getest,
+                duurzaam en klaar voor elke afdaling.
+              </p>
+            </header>
+
+            <div class="about__grid">
+              <div class="about__item">
+                <span class="about__icon">❄️</span>
+                <h3>Premium materiaal</h3>
+                <p>
+                  Alle gear wordt gekozen op prestaties, comfort en
+                  betrouwbaarheid.
+                </p>
+              </div>
+
+              <div class="about__item">
+                <span class="about__icon">🎿</span>
+                <h3>Voor elke skiër</h3>
+                <p>
+                  Van eerste rit tot zwarte piste — wij begeleiden je met de
+                  juiste keuze.
+                </p>
+              </div>
+
+              <div class="about__item">
+                <span class="about__icon">⛰️</span>
+                <h3>Gemaakt om lang mee te gaan</h3>
+                <p>
+                  Duurzame technische kleding en uitrusting die winters meegaat.
+                </p>
+              </div>
+
+              <div class="about__item">
+                <span class="about__icon">🚚</span>
+                <h3>Snelle verzending</h3>
+                <p>
+                  Vandaag besteld? Snel geleverd — zodat je zonder zorgen op pad
+                  kunt.
+                </p>
+              </div>
+            </div>
+
+            <div class="about__cta">
+              <a href="about.html" class="about-btn">Lees meer over ons →</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="howto" id="howto">
+          <div class="howto__inner">
+            <header class="howto__header">
+              <span class="howto__eyebrow">Hoe werkt het?</span>
+              <h2 class="howto__title">
+                In 3 stappen met Skyhills klaar voor de piste
+              </h2>
+              <p class="howto__subtitle">
+                Kies je uitrusting, wij zorgen voor de rest — snel, eenvoudig en
+                zonder gedoe.
+              </p>
+            </header>
+
+            <div class="howto__grid">
+              <div class="howto__item">
+                <div class="howto__icon">🛒</div>
+                <h3 class="howto__step">01 — Kies je gear</h3>
+                <p>
+                  Blader door ski’s, kleding en accessoires voor jouw niveau.
+                </p>
+              </div>
+
+              <div class="howto__item">
+                <div class="howto__icon">📦</div>
+                <h3 class="howto__step">02 — Snelle levering</h3>
+                <p>Wij verzenden direct zodat je geen tijd verliest.</p>
+              </div>
+
+              <div class="howto__item">
+                <div class="howto__icon">⛷️</div>
+                <h3 class="howto__step">03 — Geniet van de berg</h3>
+                <p>Ontvang, pak uit en je bent klaar om te gaan.</p>
+              </div>
+            </div>
+
+            <div class="howto__cta">
+              <a href="#category" class="howto-btn">Begin nu →</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="contact" id="contact">
+          <div class="contact__inner">
+            <header class="contact__header">
+              <span class="contact__eyebrow">Contact</span>
+              <h2 class="contact__title">Neem contact met ons op</h2>
+              <p class="contact__subtitle">
+                Heb je vragen over producten, levering of advies nodig? Wij
+                helpen je graag.
+              </p>
+            </header>
+
+            <div class="contact__layout">
+              <form class="contact__form" id="contactForm">
+                <div class="form-field">
+                  <label>Naam *</label>
+                  <input type="text" name="name" required />
+                </div>
+
+                <div class="form-field">
+                  <label>E-mail *</label>
+                  <input type="email" name="email" required />
+                </div>
+
+                <div class="form-field">
+                  <label>Bericht *</label>
+                  <textarea name="message" required></textarea>
+                </div>
+
+                <button type="submit" class="contact-btn">Versturen →</button>
+              </form>
+
+              <div class="contact__success" id="contactSuccess">
+                <h3>Bedankt!</h3>
+                <p>We nemen binnenkort contact met u op.</p>
+              </div>
+
+              <aside class="contact__info">
+                <h3>Onze gegevens</h3>
+
+                <ul>
+                  <li>
+                    📍 <strong>Adres:</strong><br />
+                    Wintersportlaan 12, 1012 LX Amsterdam
+                  </li>
+                  <li>
+                    📞 <strong>Telefoon:</strong><br />
+                    +31 65 3538599
+                  </li>
+                  <li>
+                    ✉️ <strong>E-mail:</strong><br />
+                    info@start-vandaag.com
+                  </li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section class="faq" id="faq">
+          <div class="faq__inner">
+            <header class="faq__header">
+              <span class="faq__eyebrow">FAQ</span>
+              <h2 class="faq__title">Veelgestelde vragen</h2>
+              <p class="faq__subtitle">
+                Vind snel antwoord op de meestgestelde vragen over bestelling,
+                levering en materiaal.
+              </p>
+            </header>
+
+            <div class="faq__list" id="faqList">
+              <article class="faq-item">
+                <button class="faq-item__question" aria-expanded="false">
+                  <span>Hoe lang duurt de levering?</span>
+                  <span class="faq-item__icon">+</span>
+                </button>
+                <div class="faq-item__answer" hidden>
+                  <p>
+                    Bestellingen worden meestal binnen 1–3 werkdagen verzonden.
+                    Tijdens het hoogseizoen kan het iets drukker zijn, maar we
+                    houden je altijd op de hoogte per e-mail.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button class="faq-item__question" aria-expanded="false">
+                  <span
+                    >Kan ik ski’s of schoenen ruilen als de maat niet
+                    klopt?</span
+                  >
+                  <span class="faq-item__icon">+</span>
+                </button>
+                <div class="faq-item__answer" hidden>
+                  <p>
+                    Ja, je kunt binnen 30 dagen ruilen, zolang het materiaal
+                    ongedragen is en in originele staat wordt teruggestuurd.
+                    Neem even contact met ons op voor de beste maatadvies.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button class="faq-item__question" aria-expanded="false">
+                  <span>Stellen jullie ook complete sets samen?</span>
+                  <span class="faq-item__icon">+</span>
+                </button>
+                <div class="faq-item__answer" hidden>
+                  <p>
+                    Zeker. We kunnen ski’s, schoenen, stokken en kleding als set
+                    adviseren op basis van jouw niveau, lengte en stijl. Stuur
+                    ons een bericht via het contactformulier.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button class="faq-item__question" aria-expanded="false">
+                  <span>Verzenden jullie ook naar het buitenland?</span>
+                  <span class="faq-item__icon">+</span>
+                </button>
+                <div class="faq-item__answer" hidden>
+                  <p>
+                    Ja, we verzenden binnen de EU. Verzendkosten en levertijd
+                    verschillen per land en worden tijdens het afrekenen
+                    duidelijk weergegeven.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__inner">
+          <div class="footer__col footer__brand">
+            <h3 class="footer__logo">Start-vandaag</h3>
+            <p>
+              Ski-uitrusting die prestaties, comfort en stijl samenbrengt –
+              klaar voor elke afdaling, van beginner tot expert.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title">Winkel</h4>
+            <ul>
+              <li><a href="skis.html">Ski’s</a></li>
+              <li><a href="clothing.html">Kleding</a></li>
+              <li><a href="accessories.html">Accessoires</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title">Informatie</h4>
+            <ul>
+              <li><a href="about">Over ons</a></li>
+              <li><a href="privacy.html">Privacybeleid</a></li>
+              <li><a href="terms.html">Algemene voorwaarden</a></li>
+              <li><a href="cookies.html">Cookiebeleid</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col footer__contact">
+            <h4 class="footer__title">Contact</h4>
+            <ul>
+              <li>📍 Wintersportlaan 12, 1012 LX Amsterdam</li>
+              <li>📞 +31 65 3538599</li>
+              <li>✉️ info@start-vandaag.nl</li>
+            </ul>
+
+            <div class="footer__socials">
+              <a
+                href="https://www.instagram.com/"
+                aria-label="Instagram"
+                class="footer__social"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="22"
+                  height="22"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+                  <circle cx="17.5" cy="6.5" r="1.5"></circle>
+                </svg>
+              </a>
+
+              <a
+                href="https://www.facebook.com/"
+                aria-label="Facebook"
+                class="footer__social"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="22"
+                  height="22"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M22 12.06C22 6.48 17.52 2 12 2S2 6.48 2 12.06c0 5.02 3.66 9.19 8.44 9.94v-7.03H8.08v-2.91h2.36V9.64c0-2.33 1.39-3.62 3.52-3.62.99 0 2.04.18 2.04.18v2.25h-1.15c-1.13 0-1.48.7-1.48 1.42v1.72h2.52l-.4 2.91h-2.12v7.03C18.34 21.25 22 17.08 22 12.06z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>&copy; 2025 Start-vandaag. Alle rechten voorbehouden.</p>
+        </div>
+      </footer>
+
+      <section class="cookies-popup" id="cookiesPopup" aria-hidden="true">
+        <div
+          class="cookies-popup__inner"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="cookiesTitle"
+        >
+          <div class="cookies-popup__content">
+            <h2 id="cookiesTitle" class="cookies-popup__title">
+              Cookies op start-vandaag.nl
+            </h2>
+            <p class="cookies-popup__text">
+              We gebruiken cookies om je ervaring te verbeteren, het verkeer te
+              analyseren en relevante content te tonen. Door op “Akkoord” te
+              klikken, ga je akkoord met het gebruik van cookies.
+            </p>
+            <div class="cookies-popup__actions">
+              <button
+                class="cookies-popup__btn cookies-popup__btn--primary"
+                id="cookiesAccept"
+              >
+                Akkoord
+              </button>
+              <a href="/cookies.html" class="cookies-popup__link">
+                Meer informatie
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const form = document.getElementById('contactForm')
+        const successBox = document.getElementById('contactSuccess')
+
+        form.addEventListener('submit', function (e) {
+          e.preventDefault()
+
+          form.style.display = 'none'
+          successBox.style.display = 'block'
+        })
+      })
+    </script>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const faqList = document.getElementById('faqList')
+        if (!faqList) return
+
+        const items = faqList.querySelectorAll('.faq-item')
+
+        items.forEach((item) => {
+          const questionBtn = item.querySelector('.faq-item__question')
+          const answer = item.querySelector('.faq-item__answer')
+
+          questionBtn.addEventListener('click', () => {
+            const isOpen = item.classList.contains('is-open')
+
+            items.forEach((other) => {
+              const otherBtn = other.querySelector('.faq-item__question')
+              const otherAnswer = other.querySelector('.faq-item__answer')
+              other.classList.remove('is-open')
+              otherBtn.setAttribute('aria-expanded', 'false')
+              otherAnswer.hidden = true
+            })
+
+            if (!isOpen) {
+              item.classList.add('is-open')
+              questionBtn.setAttribute('aria-expanded', 'true')
+              answer.hidden = false
+            }
+          })
+        })
+      })
+    </script>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const popup = document.getElementById('cookiesPopup')
+        const acceptBtn = document.getElementById('cookiesAccept')
+        const STORAGE_KEY = 'cookieConsent'
+
+        if (!popup || !acceptBtn) return
+
+        const consent = localStorage.getItem(STORAGE_KEY)
+
+        if (!consent) {
+          popup.style.display = 'flex'
+          popup.setAttribute('aria-hidden', 'false')
+        }
+
+        acceptBtn.addEventListener('click', function () {
+          localStorage.setItem(STORAGE_KEY, 'accepted')
+          popup.style.display = 'none'
+          popup.setAttribute('aria-hidden', 'true')
+        })
+      })
+    </script>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const cartCountEl = document.querySelector('.header__cart-count')
+        const favCountEl = document.querySelector('.header__fav-count')
+
+        const cart = JSON.parse(localStorage.getItem('cart') || '[]')
+        const favs = JSON.parse(localStorage.getItem('favorites') || '[]')
+
+        if (cartCountEl) {
+          cartCountEl.textContent = cart.length
+        }
+
+        if (favCountEl) {
+          favCountEl.textContent = favs.length
+        }
+      })
+    </script>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>

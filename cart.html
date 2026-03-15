@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Winkelwagen – jouw geselecteerde ski’s en uitrusting bij Start-vandaag
+    </title>
+    <meta
+      name="description"
+      content="Hier ligt wat je voor ogen hebt: ski’s en uitrusting die je hebt gekozen. Controleer je selectie, pas aan wat je nodig hebt en rond je bestelling af met vertrouwen — wij zorgen voor de rest."
+    />
+    <link rel="icon" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <header class="header">
+        <div class="header__inner">
+          <a href="/" class="header__logo">
+            <img src="images/logo.webp" alt="" />
+          </a>
+
+          <nav class="header__nav" id="mainNav" aria-label="Hoofdmenu">
+            <ul class="header__nav-list">
+              <li><a href="/" class="header__nav-link">Home</a></li>
+              <li>
+                <a href="about.html" class="header__nav-link">Over ons</a>
+              </li>
+              <li><a href="skis.html" class="header__nav-link">Ski’s</a></li>
+              <li>
+                <a href="clothing.html" class="header__nav-link">Kleding</a>
+              </li>
+              <li>
+                <a href="accessories.html" class="header__nav-link"
+                  >Accessoires</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" class="header__nav-link">Contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header__actions">
+            <a href="favorite.html" class="header__fav" aria-label="Favorieten">
+              <span class="header__fav-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 21s-6.5-4-9-8.3C1 9.1 2.5 5 6.4 4 8.7 3.3 10.7 4.8 12 6.5c1.3-1.7 3.3-3.2 5.6-2.5 3.9 1 5.4 5.1 3.4 8.7C18.5 17 12 21 12 21z"
+                  />
+                </svg>
+              </span>
+              <span class="header__fav-count">0</span>
+            </a>
+
+            <a href="cart.html" class="header__cart" aria-label="Winkelwagen">
+              <span class="header__cart-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M7 4h-2l-1 3h2l2.5 9h9l2.5-9h2l-1-3h-2" />
+                  <circle cx="10" cy="20" r="1.5" />
+                  <circle cx="17" cy="20" r="1.5" />
+                </svg>
+              </span>
+              <span class="header__cart-count">0</span>
+            </a>
+
+            <button
+              class="header__burger"
+              id="burgerBtn"
+              aria-label="Menu openen"
+              aria-expanded="false"
+            >
+              <span class="header__burger-line"></span>
+              <span class="header__burger-line"></span>
+              <span class="header__burger-line"></span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main class="main">
+        <section class="cart" id="cartSection">
+          <div class="wrapper">
+            <h2>Winkelwagen</h2>
+            <p class="cart-empty">
+              Je winkelwagen is leeg. Voeg ski’s toe om te bestellen.
+            </p>
+
+            <div class="cart-grid"></div>
+
+            <div class="cart-summary">
+              <span>Totaal: € <span id="cartTotal">0</span></span>
+              <button id="checkoutBtn" class="checkout-btn open-checkout">
+                Afrekenen →
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <div class="checkout-popup" id="checkoutPopup" aria-hidden="true">
+          <div class="checkout-popup__overlay"></div>
+
+          <div class="checkout-popup__box">
+            <button class="checkout-popup__close" id="checkoutClose">×</button>
+
+            <h2>Bestelling afronden</h2>
+            <p>
+              Laat je gegevens achter — we nemen contact met je op om je
+              bestelling te bevestigen.
+            </p>
+
+            <form id="popupCheckoutForm" class="checkout-popup__form">
+              <label>Naam *</label>
+              <input type="text" name="name" required />
+
+              <label>E-mail *</label>
+              <input type="email" name="email" required />
+
+              <label>Telefoon *</label>
+              <input type="tel" name="phone" required />
+
+              <button type="submit" class="checkout-popup__submit">
+                Versturen →
+              </button>
+            </form>
+
+            <div id="popupSuccess" class="checkout-popup__success">
+              ✔ Bedankt! Je aanvraag is verzonden — we nemen snel contact met je
+              op.
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer class="footer">
+        <div class="footer__inner">
+          <div class="footer__col footer__brand">
+            <h3 class="footer__logo">Start-vandaag</h3>
+            <p>
+              Ski-uitrusting die prestaties, comfort en stijl samenbrengt –
+              klaar voor elke afdaling, van beginner tot expert.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title">Winkel</h4>
+            <ul>
+              <li><a href="skis.html">Ski’s</a></li>
+              <li><a href="clothing.html">Kleding</a></li>
+              <li><a href="accessories.html">Accessoires</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title">Informatie</h4>
+            <ul>
+              <li><a href="about">Over ons</a></li>
+              <li><a href="privacy.html">Privacybeleid</a></li>
+              <li><a href="terms.html">Algemene voorwaarden</a></li>
+              <li><a href="cookies.html">Cookiebeleid</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col footer__contact">
+            <h4 class="footer__title">Contact</h4>
+            <ul>
+              <li>📍 Wintersportlaan 12, 1012 LX Amsterdam</li>
+              <li>📞 +31 65 3538599</li>
+              <li>✉️ info@start-vandaag.nl</li>
+            </ul>
+
+            <div class="footer__socials">
+              <a
+                href="https://www.instagram.com/"
+                aria-label="Instagram"
+                class="footer__social"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="22"
+                  height="22"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+                  <circle cx="17.5" cy="6.5" r="1.5"></circle>
+                </svg>
+              </a>
+
+              <a
+                href="https://www.facebook.com/"
+                aria-label="Facebook"
+                class="footer__social"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="22"
+                  height="22"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M22 12.06C22 6.48 17.52 2 12 2S2 6.48 2 12.06c0 5.02 3.66 9.19 8.44 9.94v-7.03H8.08v-2.91h2.36V9.64c0-2.33 1.39-3.62 3.52-3.62.99 0 2.04.18 2.04.18v2.25h-1.15c-1.13 0-1.48.7-1.48 1.42v1.72h2.52l-.4 2.91h-2.12v7.03C18.34 21.25 22 17.08 22 12.06z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>&copy; 2025 Start-vandaag. Alle rechten voorbehouden.</p>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const cartCountEl = document.querySelector('.header__cart-count')
+        const favCountEl = document.querySelector('.header__fav-count')
+
+        const cart = JSON.parse(localStorage.getItem('cart') || '[]')
+        const favs = JSON.parse(localStorage.getItem('favorites') || '[]')
+
+        if (cartCountEl) {
+          cartCountEl.textContent = cart.length
+        }
+
+        if (favCountEl) {
+          favCountEl.textContent = favs.length
+        }
+      })
+    </script>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const popup = document.getElementById('checkoutPopup')
+        const form = document.getElementById('popupCheckoutForm')
+        const successBox = document.getElementById('popupSuccess')
+        const closeBtn = document.getElementById('checkoutClose')
+
+        document.querySelectorAll('.open-checkout').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            popup.style.display = 'flex'
+            popup.setAttribute('aria-hidden', 'false')
+          })
+        })
+
+        function closePopup() {
+          popup.style.display = 'none'
+          popup.setAttribute('aria-hidden', 'true')
+          successBox.style.display = 'none'
+        }
+
+        closeBtn.addEventListener('click', closePopup)
+
+        popup
+          .querySelector('.checkout-popup__overlay')
+          .addEventListener('click', closePopup)
+
+        form.addEventListener('submit', (e) => {
+          e.preventDefault()
+
+          // success msg
+          successBox.style.display = 'block'
+          form.reset()
+
+          // очистить localStorage
+          localStorage.removeItem('cart')
+
+          // 1) обнулить счетчик сразу
+          const cartCounter = document.querySelector('.header__cart-count')
+          if (cartCounter) cartCounter.textContent = 0
+
+          // 2) найти дом-элементы корзины и обновить их вручную
+          const cartGrid = document.querySelector('.cart-grid')
+          const cartEmptyMessage = document.querySelector('.cart-empty')
+          const cartSummary = document.querySelector('.cart-summary')
+
+          if (cartGrid) cartGrid.innerHTML = ''
+          if (cartSummary) cartSummary.style.display = 'none'
+          if (cartEmptyMessage) cartEmptyMessage.style.display = 'block'
+        })
+      })
+    </script>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>

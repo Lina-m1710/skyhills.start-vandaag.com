@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      UV Snow Goggles – helder zicht en bescherming in elk sneeuwmoment |
+      Start-vandaag
+    </title>
+    <meta
+      name="description"
+      content="UV Snow Goggles geven je rust in de sneeuw: scherp zicht, minder schittering en bescherming tegen wind en koude. Dit model wordt gedragen door wintersporters die hun ogen willen ontzien zonder in te leveren op comfort of stijl. Een bril die je niet alleen op zet — maar niet meer wil afzetten zodra de zon doorbreekt of de sneeuw opsteekt."
+    />
+    <link rel="icon" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div class="layout">
+      <header class="header">
+        <div class="header__inner">
+          <a href="/" class="header__logo">
+            <img src="images/logo.webp" alt="" />
+          </a>
+
+          <nav class="header__nav" id="mainNav" aria-label="Hoofdmenu">
+            <ul class="header__nav-list">
+              <li><a href="/" class="header__nav-link">Home</a></li>
+              <li>
+                <a href="about.html" class="header__nav-link">Over ons</a>
+              </li>
+              <li><a href="skis.html" class="header__nav-link">Ski’s</a></li>
+              <li>
+                <a href="clothing.html" class="header__nav-link">Kleding</a>
+              </li>
+              <li>
+                <a href="accessories.html" class="header__nav-link"
+                  >Accessoires</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" class="header__nav-link">Contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header__actions">
+            <a href="favorite.html" class="header__fav" aria-label="Favorieten">
+              <span class="header__fav-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 21s-6.5-4-9-8.3C1 9.1 2.5 5 6.4 4 8.7 3.3 10.7 4.8 12 6.5c1.3-1.7 3.3-3.2 5.6-2.5 3.9 1 5.4 5.1 3.4 8.7C18.5 17 12 21 12 21z"
+                  />
+                </svg>
+              </span>
+              <span class="header__fav-count">0</span>
+            </a>
+
+            <a href="cart.html" class="header__cart" aria-label="Winkelwagen">
+              <span class="header__cart-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M7 4h-2l-1 3h2l2.5 9h9l2.5-9h2l-1-3h-2" />
+                  <circle cx="10" cy="20" r="1.5" />
+                  <circle cx="17" cy="20" r="1.5" />
+                </svg>
+              </span>
+              <span class="header__cart-count">0</span>
+            </a>
+
+            <button
+              class="header__burger"
+              id="burgerBtn"
+              aria-label="Menu openen"
+              aria-expanded="false"
+            >
+              <span class="header__burger-line"></span>
+              <span class="header__burger-line"></span>
+              <span class="header__burger-line"></span>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main class="main">
+        <section class="product-page">
+          <div class="product-page__inner">
+            <article
+              class="product-page__layout product-card"
+              data-name="UV Snow Goggles"
+              data-price="89"
+            >
+              <div class="product-page__gallery">
+                <div class="product-page__thumbs">
+                  <button class="product-page__thumb is-active" type="button">
+                    <img
+                      src="images/acc-2.webp"
+                      alt="UV Snow Goggles front view"
+                    />
+                  </button>
+                </div>
+              </div>
+
+              <div class="product-page__info">
+                <span class="product-page__eyebrow"
+                  >Accessoires · Bescherming</span
+                >
+                <h1 class="product-page__title">UV Snow Goggles</h1>
+
+                <div class="product-page__meta-row">
+                  <span class="product-page__tag">Aanbevolen</span>
+                  <span class="product-page__label">
+                    Helder zicht · Minder schittering · Comfort in sneeuw & zon
+                  </span>
+                </div>
+
+                <p class="product-page__lead">
+                  Een goede bril laat je vergeten dat hij er is. Deze goggles
+                  filteren UV-straling, temperen felle reflectie van sneeuw en
+                  blijven comfortabel zitten – zelfs wanneer je lang onderweg
+                  bent. Ideaal voor dagen waarop licht en weer constant
+                  veranderen.
+                </p>
+
+                <div class="product-page__price-block">
+                  <div>
+                    <span class="product-page__price">€ 89</span>
+                    <span class="product-page__note"
+                      >Incl. btw · Excl. verzending</span
+                    >
+                  </div>
+                </div>
+
+                <div class="product-page__options">
+                  <div class="product-page__field">
+                    <label for="lensSelect">Lens tint</label>
+                    <select id="lensSelect" name="lens">
+                      <option value="universeel">
+                        Universeel – geschikt voor wisselend licht
+                      </option>
+                      <option value="zon" selected>
+                        Felle zon – extra bescherming
+                      </option>
+                      <option value="bewolkt">
+                        Bewolkt – meer contrast bij vlak licht
+                      </option>
+                    </select>
+                  </div>
+
+                  <div class="product-page__field">
+                    <label for="fitSelect">Pasvorm</label>
+                    <select id="fitSelect" name="fit">
+                      <option>Medium Fit</option>
+                      <option selected>Universal Comfort Fit</option>
+                      <option>Helmet-friendly Fit</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="product-page__actions">
+                  <button
+                    class="product-card__cart product-page__cart"
+                    type="button"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M6 6h15l-1.5 8h-12z" />
+                      <circle cx="10" cy="19" r="1.5" />
+                      <circle cx="17" cy="19" r="1.5" />
+                    </svg>
+                    In winkelwagen
+                  </button>
+
+                  <button
+                    class="product-card__fav product-page__fav"
+                    type="button"
+                    aria-pressed="false"
+                    data-state="off"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="18"
+                      height="18"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M12.1 4.53c1.76-1.74 4.63-1.74 6.39 0 1.76 1.74 1.76 4.57 0 6.31l-6.39 6.31-6.39-6.31c-1.76-1.74-1.76-4.57 0-6.31 1.76-1.74 4.63-1.74 6.39 0z"
+                      />
+                    </svg>
+                    Toevoegen aan favorieten
+                  </button>
+                </div>
+
+                <div class="product-page__details">
+                  <h2>Waarom deze goggles?</h2>
+                  <ul>
+                    <li>
+                      <strong>UV-bescherming</strong>: voorkomt vermoeide ogen
+                      en schittering.
+                    </li>
+                    <li>
+                      Comfortabele foamlaag die zich vormt naar je gezicht.
+                    </li>
+                    <li>
+                      Ventilatiekanalen verminderen condens bij wisselende
+                      temperaturen.
+                    </li>
+                    <li>
+                      Lens die contrast verhoogt zodat terrein beter zichtbaar
+                      is.
+                    </li>
+                    <li>
+                      Een bril die je draagt en daarna pas merkt als je hem
+                      afzet — precies zoals het hoort.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <div class="footer__inner">
+          <div class="footer__col footer__brand">
+            <h3 class="footer__logo">Start-vandaag</h3>
+            <p>
+              Ski-uitrusting die prestaties, comfort en stijl samenbrengt –
+              klaar voor elke afdaling, van beginner tot expert.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title">Winkel</h4>
+            <ul>
+              <li><a href="skis.html">Ski’s</a></li>
+              <li><a href="clothing.html">Kleding</a></li>
+              <li><a href="accessories.html">Accessoires</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h4 class="footer__title">Informatie</h4>
+            <ul>
+              <li><a href="about">Over ons</a></li>
+              <li><a href="privacy.html">Privacybeleid</a></li>
+              <li><a href="terms.html">Algemene voorwaarden</a></li>
+              <li><a href="cookies.html">Cookiebeleid</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col footer__contact">
+            <h4 class="footer__title">Contact</h4>
+            <ul>
+              <li>📍 Wintersportlaan 12, 1012 LX Amsterdam</li>
+              <li>📞 +31 65 3538599</li>
+              <li>✉️ info@start-vandaag.nl</li>
+            </ul>
+
+            <div class="footer__socials">
+              <a
+                href="https://www.instagram.com/"
+                aria-label="Instagram"
+                class="footer__social"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="22"
+                  height="22"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path>
+                  <circle cx="17.5" cy="6.5" r="1.5"></circle>
+                </svg>
+              </a>
+
+              <a
+                href="https://www.facebook.com/"
+                aria-label="Facebook"
+                class="footer__social"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="22"
+                  height="22"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M22 12.06C22 6.48 17.52 2 12 2S2 6.48 2 12.06c0 5.02 3.66 9.19 8.44 9.94v-7.03H8.08v-2.91h2.36V9.64c0-2.33 1.39-3.62 3.52-3.62.99 0 2.04.18 2.04.18v2.25h-1.15c-1.13 0-1.48.7-1.48 1.42v1.72h2.52l-.4 2.91h-2.12v7.03C18.34 21.25 22 17.08 22 12.06z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>&copy; 2025 Start-vandaag. Alle rechten voorbehouden.</p>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        let favs = JSON.parse(localStorage.getItem('favorites') || '[]')
+
+        function addToFavorites(button, card) {
+          const product = {
+            name: card.dataset.name,
+            price: card.dataset.price,
+            img: card.querySelector('img').src,
+          }
+
+          const exists = favs.find((p) => p.name === product.name)
+
+          if (!exists) {
+            favs.push(product)
+            localStorage.setItem('favorites', JSON.stringify(favs))
+
+            button.dataset.state = 'on'
+            button.setAttribute('aria-pressed', 'true')
+            button.classList.add('is-active')
+            button.innerHTML = `❤️ In favorieten`
+          }
+        }
+
+        document.body.addEventListener('click', (e) => {
+          if (!e.target.closest('.product-card__fav')) return
+
+          const button = e.target.closest('.product-card__fav')
+          const card = button.closest('.product-card')
+
+          addToFavorites(button, card)
+
+          if (window.updateFavoritesCounter) {
+            updateFavoritesCounter()
+          }
+        })
+
+        document.querySelectorAll('.product-card__fav').forEach((btn) => {
+          const card = btn.closest('.product-card')
+          const exists = favs.find((p) => p.name === card.dataset.name)
+
+          if (exists) {
+            btn.dataset.state = 'on'
+            btn.setAttribute('aria-pressed', 'true')
+            btn.classList.add('is-active')
+            btn.innerHTML = `❤️ In favorieten`
+          }
+        })
+      })
+    </script>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>
